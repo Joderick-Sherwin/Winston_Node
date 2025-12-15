@@ -1,0 +1,7 @@
+{"level":"info","message":"User has requested for GET for /books"}
+{"level":"info","message":"User has requested for GET for /favicon.ico"}
+{"level":"info","message":"User has requested for GET for /books/book/10"}
+{"level":"info","message":"User has requested for POST for /product/add"}
+{"level":"info","message":"Product added successfully: {\"id\":4,\"name\":\"Headphones\",\"price\":150}"}
+{"level":"info","message":"User has requested for POST for /product/add"}
+{"level":"warn","message":"Product price must be greater than zero: 0"}
